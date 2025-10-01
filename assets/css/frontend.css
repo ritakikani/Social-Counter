@@ -1,0 +1,154 @@
+/*social network page start*/
+.tjf-jobs-social-media-section{
+    background-color: var(--main-theme-light-color);
+    padding: 60px 0; 
+}
+.tjf-jobs-social-media-page {
+    padding: 20px;
+    border: 1px solid transparent;
+    display: block;
+    border-radius: 6px;
+    position: relative;
+    height: 100%;
+    background-color: #fff;
+}
+.tjf-jobs-social-media-page:hover{
+    color: var(--main-dark-txt-color);
+}
+
+.tjf-jobs-social-media-page img {
+    max-width: 130px;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.tjf-jobs-social-media-page small {
+    color: var(--main-txt-color);
+    display: block;
+}
+
+.tjf-jobs-social-media-page h4 {
+    margin: 0;
+    font-size: 20px;
+    font-family: 'latobold';
+}
+
+.tjf-jobs-social-media-page i {
+    position: absolute;
+    right: 20px;
+    bottom: 30px;
+}
+
+.tjf-jobs-social-media-page h5 {
+    margin-top: 0;
+    font-family: 'latobold';
+    font-size: 20px;
+}
+
+.tjf-jobs-social-media-page:hover {
+    border: 1px solid var(--main-theme-color);
+    box-shadow: 0 10px 30px rgb(255 120 0 / 10%);
+}
+.tjf-jobs-social-media-view-more {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--main-theme-color);
+    font-family: 'latobold';
+    font-size: 20px;
+}
+
+
+
+.tjf-total-network-section {
+    padding: 60px 0;
+}
+.tjf-total-network {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 6px;
+    box-shadow: 0 10px 30px rgb(0 0 0 / 5%);
+    height: 100%;
+}
+.tjf-total-network i {
+    width: 60px;
+    height: 60px;
+    background-color: var(--main-gray-bg-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    font-size: 24px;
+    margin-right: 20px;
+}
+.tjf-total-network p {
+    margin: 0px 0 10px;
+}
+.tjf-total-network h2 {
+    margin: 0;
+    font-family: 'latobold';
+}
+
+
+.tjf-jobs-others-social-media {
+    padding: 60px 0;
+}
+
+.tjf-jobs-others-social-media-flex {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    background-color: #fff;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgb(0 0 0 / 5%);
+}
+
+.tjf-jobs-others-social-media-img {
+    border-radius: 6px;
+    margin-right: 20px;
+    flex: 0 0 130px;
+    line-height: 0;
+    overflow: hidden;
+}
+
+.tjf-jobs-others-social-media-content h4 {
+    margin-top: 0;
+    font-family: 'latobold';
+    font-size: 20px;
+    width: 100%;
+}
+
+.tjf-jobs-others-social-media-likes b, .tjf-jobs-others-social-media-followers b {
+    display: block;
+    font-family: 'latobold';
+    font-size: 20px;
+}
+
+
+.tjf-jobs-others-social-media-content {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.tjf-jobs-others-social-media-likes {
+    width: 50%;
+    padding-right: 10px;
+}
+
+.tjf-jobs-others-social-media-flex:hover {
+    color: var(--main-txt-url-color);
+    background-color: var(--main-gray-bg-color);
+}
+.tjf-jobs-facebook-group {
+    background-color: var(--main-theme-light-color);
+    padding: 60px 0;
+}
+.tjf-jobs-social-media-page .tjf-icon-linkedin {
+    color: #0070ac;
+}
+.tjf-jobs-social-media-page .tjf-icon-facebook {
+    color: #38539b;
+}
+/*social network page end*/
